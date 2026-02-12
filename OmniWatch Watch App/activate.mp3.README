@@ -1,0 +1,16 @@
+# Activation Sound Placeholder
+
+This file is a placeholder for the Omnitrix activation sound effect.
+
+To add the activation sound:
+
+1. Obtain or create an MP3 file of the Omnitrix activation sound
+2. Rename it to `activate.mp3`
+3. Replace this file with your MP3 file
+4. Make sure `activate.mp3` is included in the target's "Copy Bundle Resources" build phase
+
+The sound should be approximately 1-2 seconds long and play when the user taps
+the screen to activate the Omnitrix.
+
+Alternatively, you can comment out the `playActivationSound()` call in
+`ContentView.swift` if you don't want sound.
